@@ -11,6 +11,7 @@ A curated list of amazingly awesome free (stock) photo resources for your projec
 * [AllTheFreeStock](http://allthefreestock.com/) - CC0 images. Some of the video requires attribution
 * [altphotos.com](https://altphotos.com/) - curated collection of CC0 photos, free for commercial use, no attribution or signup required
 * [foodiesfeed.com](http://foodiesfeed.com/) - food images, free of licences
+* [Free for Creators](https://github.com/skyzhao1223/free-for-creators) - a licence-transparent index of free photo, footage, music, sound, font and 3D sources; every entry states the licence, whether attribution is required and whether commercial use is safe
 * [freerangestock.com](https://freerangestock.com/) - photos & textures, free for commercial use, no attribution; free account required to download (proprietary licence, not CC0)
 * [getrefe.tumblr.com](http://getrefe.tumblr.com/) - photos of people interacting with technology for personal or commercial projects
 * [goodfreephotos.com](https://www.goodfreephotos.com/) - public domain travel, nature & animal photos, free for commercial use, no attribution or account required
